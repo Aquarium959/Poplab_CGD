@@ -1,0 +1,594 @@
+{
+	"projectFormatVersion": 1,
+	"savedWithRelease": 47603,
+	"name": "Pop Lab",
+	"runtime": "c3",
+	"useWorker": "auto",
+	"bundleAddons": false,
+	"usedAddons": [
+		{
+			"type": "plugin",
+			"id": "Audio",
+			"name": "音频",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "ConstructGameServices",
+			"name": "游戏服务",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Dictionary",
+			"name": "字典",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Keyboard",
+			"name": "键盘",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "LocalStorage",
+			"name": "本地存储",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "NinePatch",
+			"name": "九宫图",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Sprite",
+			"name": "精灵",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Spritefont2",
+			"name": "位图字体",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "gamepad",
+			"name": "手柄",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "Bullet",
+			"name": "子弹",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "Fade",
+			"name": "淡入淡出",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "Flash",
+			"name": "闪烁",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "Pin",
+			"name": "固定",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "Sin",
+			"name": "正弦运动",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "effect",
+			"id": "brightness",
+			"name": "亮度",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "effect",
+			"id": "tint",
+			"name": "颜色叠加",
+			"author": "Scirra",
+			"bundled": false
+		}
+	],
+	"uniqueId": "9dhxwsiw85c",
+	"objectTypes": {
+		"items": [
+			"ConstructGameServices"
+		],
+		"subfolders": [
+			{
+				"items": [
+					"Audio",
+					"Gamepad",
+					"Keyboard",
+					"LocalStorage",
+					"MenuController",
+					"GameTimer",
+					"SaveData"
+				],
+				"subfolders": [],
+				"name": "System"
+			},
+			{
+				"items": [
+					"SpriteFont_Yellow",
+					"SpriteFont_Green",
+					"ComboCounter",
+					"SpriteFont_White"
+				],
+				"subfolders": [],
+				"name": "Spritefonts"
+			},
+			{
+				"items": [
+					"Block",
+					"BlockDropper",
+					"ChainEnabler",
+					"Cursor",
+					"Cursor_Detector_Left",
+					"Cursor_Detector_Right",
+					"GameOverLine",
+					"PlayField",
+					"SwapBlocker"
+				],
+				"subfolders": [],
+				"name": "GameObjects"
+			},
+			{
+				"items": [
+					"Particle_Pop",
+					"Particle_Spray",
+					"Transition"
+				],
+				"subfolders": [],
+				"name": "FX"
+			},
+			{
+				"items": [
+					"Background_PlayField",
+					"Background_Tube",
+					"Background_TitleScreen",
+					"Menu_Panel",
+					"MenuButton",
+					"Logo_Large",
+					"Logo_Small",
+					"PauseDarkening"
+				],
+				"subfolders": [],
+				"name": "Backdrops"
+			}
+		]
+	},
+	"functionsName": "Functions",
+	"autosaveData": null,
+	"containers": [
+		{
+			"members": [
+				"Cursor",
+				"Cursor_Detector_Left",
+				"Cursor_Detector_Right"
+			]
+		}
+	],
+	"families": {
+		"items": [
+			"SpriteFonts"
+		],
+		"subfolders": []
+	},
+	"layouts": {
+		"items": [
+			"ObjectBank",
+			"Opening",
+			"TitleScreen",
+			"Credits",
+			"GameModeSelection",
+			"GameRoom"
+		],
+		"subfolders": []
+	},
+	"eventSheets": {
+		"items": [
+			"eGameRoom",
+			"eTitleScreen",
+			"eGlobal",
+			"eOpening",
+			"eCredits",
+			"eGameModeSelection"
+		],
+		"subfolders": []
+	},
+	"rootFileFolders": {
+		"script": {
+			"items": [],
+			"subfolders": []
+		},
+		"sound": {
+			"items": [
+				{
+					"name": "Chain_9.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 362095170648354,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Chain_10.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 320546923022360,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Combo.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 889472616588480,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Combo_4.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 473133022517979,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Combo_5.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 471024741760954,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Combo_6.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 873982687155384,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Combo_7.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 456223068859700,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Combo_8.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 718231287097386,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Combo_9.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 932219692604009,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Combo_10.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 903025833062082,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "GameOver.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 575855987966825,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Match.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 581117936454937,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Menu_Adjust.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 752226308243952,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "BlockDestroy.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 868485740944801,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "BlockLand.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 973836403748149,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "BlockSwap.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 700342280561882,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Chain.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 585454110796665,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Chain_4.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 703577289711874,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Chain_5.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 236347499117421,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Chain_6.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 246741896933664,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Chain_7.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 879851663937674,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Chain_8.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 862820202908974,
+					"file-info": {
+						"purpose": "none"
+					}
+				}
+			],
+			"subfolders": []
+		},
+		"music": {
+			"items": [
+				{
+					"name": "OpeningJingle.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 417011832474771,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Credits.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 670610655667845,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "Puzzle_3b.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 161849816192267,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "GamePlay.webm",
+					"type": "audio/webm; codecs=opus",
+					"sid": 827982564023879,
+					"file-info": {
+						"purpose": "none"
+					}
+				}
+			],
+			"subfolders": []
+		},
+		"video": {
+			"items": [],
+			"subfolders": []
+		},
+		"font": {
+			"items": [],
+			"subfolders": []
+		},
+		"icon": {
+			"items": [
+				{
+					"name": "icon-16.png",
+					"type": "image/png",
+					"sid": 898882954443789,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-32.png",
+					"type": "image/png",
+					"sid": 732078994504648,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-114.png",
+					"type": "image/png",
+					"sid": 396492779275108,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-128.png",
+					"type": "image/png",
+					"sid": 960679649485260,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "icon-256.png",
+					"type": "image/png",
+					"sid": 652962118033018,
+					"icon-info": {
+						"purpose": "app-icon"
+					}
+				},
+				{
+					"name": "loading-logo.png",
+					"type": "image/png",
+					"sid": 729353351252254,
+					"icon-info": {
+						"purpose": "loading-logo"
+					}
+				}
+			],
+			"subfolders": []
+		},
+		"general": {
+			"items": [],
+			"subfolders": []
+		}
+	},
+	"timelines": {
+		"items": [],
+		"subfolders": [
+			{
+				"items": [],
+				"subfolders": []
+			}
+		]
+	},
+	"flowcharts": {
+		"items": [],
+		"subfolders": []
+	},
+	"models3d": {
+		"items": [],
+		"subfolders": []
+	},
+	"properties": {
+		"description": "",
+		"version": "1.0.0.0",
+		"autoIncrementVersion": false,
+		"author": "Tokinsom & Aquatic Moon",
+		"authorEmail": "",
+		"authorWebsite": "http://",
+		"appId": "com.mycompany.myapp",
+		"pixelRounding": false,
+		"zAxisScale": "normalized",
+		"fov": 0.7853981633974483,
+		"useLoaderLayout": false,
+		"fullscreenMode": "letterbox-scale",
+		"fullscreenQuality": "low",
+		"viewportFit": "auto",
+		"backgroundColor": [
+			0,
+			0,
+			0,
+			0
+		],
+		"splashColor": [
+			1,
+			1,
+			1,
+			0
+		],
+		"useThemeColor": false,
+		"themeColor": [
+			1,
+			1,
+			1,
+			0
+		],
+		"orientations": "any",
+		"webgpu": "auto",
+		"multitexturing": "auto",
+		"gpuPreference": "high-performance",
+		"framerateMode": "vsync",
+		"fixedFramerate": 30,
+		"sampling": "trilinear",
+		"downscaling": "medium",
+		"renderingMode": "auto",
+		"anisotropicFiltering": "auto",
+		"zNear": 1,
+		"zFar": 10000,
+		"maxSpriteSheetSize": 2048,
+		"loaderStyle": "splash",
+		"preloadSounds": true,
+		"uidAllocationMode": "increment",
+		"cordovaiOSScheme": "app",
+		"cordovaAndroidScheme": "https",
+		"exportFileStructure": "folders",
+		"scriptsType": "module"
+	},
+	"viewportWidth": 480,
+	"viewportHeight": 640,
+	"firstLayout": "Opening"
+}
